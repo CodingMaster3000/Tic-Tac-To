@@ -7,6 +7,7 @@ namespace Tic_Tac_To
     public static class Constants
     {
         public const int GRID_SIZE = 3;
-
+        public const string PLAYER_X_SYMBOL = "X";
+        public const string PLAYER_0_SYMBOL = "0";
     }
 }
